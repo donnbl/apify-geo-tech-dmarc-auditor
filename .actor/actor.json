@@ -5,6 +5,7 @@
   "description": "Audit hundreds of domains fast with zero headless browser: llms.txt, AI crawler rules (GPTBot, ClaudeBot, PerplexityBot), JSON-LD schema, 35+ tech stack signatures, DMARC/SPF/MX/BIMI, SSL expiry, public emails/socials, and agency sales hooks.",
   "version": "1.0",
   "input": "./input_schema.json",
+  "output": "./output_schema.json",
   "storages": {
     "dataset": "./dataset_schema.json"
   },
