@@ -1,0 +1,38 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "Audit Overview",
+      "transformation": {
+        "fields": [
+          "domain",
+          "httpStatus",
+          "geoScore",
+          "leadOpportunityScore",
+          "hasLlmsTxt",
+          "dmarcPolicy",
+          "emailProvider",
+          "techStackSummary",
+          "emailsFound",
+          "topSalesHook"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "domain": { "label": "Domain", "format": "text" },
+          "httpStatus": { "label": "HTTP", "format": "number" },
+          "geoScore": { "label": "GEO Score", "format": "number" },
+          "leadOpportunityScore": { "label": "Lead Opp", "format": "number" },
+          "hasLlmsTxt": { "label": "llms.txt", "format": "boolean" },
+          "dmarcPolicy": { "label": "DMARC", "format": "text" },
+          "emailProvider": { "label": "Email Host", "format": "text" },
+          "techStackSummary": { "label": "Tech Stack", "format": "text" },
+          "emailsFound": { "label": "Emails", "format": "array" },
+          "topSalesHook": { "label": "Top Sales Hook", "format": "text" }
+        }
+      }
+    }
+  }
+}
