@@ -1,10 +1,11 @@
 {
-  "actorSpecification": 1,
-  "fields": {
-    "dataset": {
+  "actorOutputSchemaVersion": 1,
+  "title": "Audit Results",
+  "description": "Structured AI/GEO Readiness, Tech Stack, DMARC/SPF/MX, SSL & contact audit results for each audited domain.",
+  "properties": {
+    "results": {
       "type": "string",
       "title": "Audit Results Dataset",
-      "description": "URL to the dataset containing one structured AI/GEO, Tech Stack, DMARC/SPF/MX, SSL & contact audit object per domain.",
       "template": "{{links.apiDefaultDatasetUrl}}/items"
     }
   }
