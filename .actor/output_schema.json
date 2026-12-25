@@ -1,0 +1,11 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "dataset": {
+      "type": "string",
+      "title": "Audit Results Dataset",
+      "description": "URL to the dataset containing one structured AI/GEO, Tech Stack, DMARC/SPF/MX, SSL & contact audit object per domain.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}
