@@ -1,0 +1,46 @@
+{
+  "title": "AI/GEO Readiness, Tech Stack & DMARC B2B Auditor Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "domains": {
+      "title": "Domains to audit",
+      "type": "array",
+      "description": "List of domains or URLs to audit (e.g. dprime.org, stripe.com).",
+      "editor": "stringList",
+      "default": ["dprime.org", "stripe.com"],
+      "prefill": ["dprime.org", "stripe.com"]
+    },
+    "concurrency": {
+      "title": "Concurrency",
+      "type": "integer",
+      "description": "Number of domains audited in parallel.",
+      "default": 5,
+      "minimum": 1,
+      "maximum": 20
+    },
+    "timeoutMs": {
+      "title": "HTTP / DNS / TLS timeout (ms)",
+      "type": "integer",
+      "description": "Per-request timeout in milliseconds.",
+      "default": 12000,
+      "minimum": 3000,
+      "maximum": 30000
+    },
+    "checkContactPage": {
+      "title": "Check /contact or /about if no email on homepage",
+      "type": "boolean",
+      "description": "When enabled, fetches one contact/about page if the homepage has no public email.",
+      "default": true
+    },
+    "maxDomains": {
+      "title": "Max domains per run",
+      "type": "integer",
+      "description": "Hard cap on domains audited in a single run.",
+      "default": 500,
+      "minimum": 1,
+      "maximum": 10000
+    }
+  },
+  "required": ["domains"]
+}
