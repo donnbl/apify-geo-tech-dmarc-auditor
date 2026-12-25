@@ -1,0 +1,19 @@
+{
+  "name": "ai-geo-tech-dmarc-auditor",
+  "version": "1.0.0",
+  "description": "Zero-browser B2B domain auditor: AI/GEO readiness (llms.txt, AI crawler robots.txt, JSON-LD), Tech Stack, DMARC/SPF/MX, SSL & contact lead extraction. Pay-Per-Event & MCP ready.",
+  "type": "module",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "node src/main.js",
+    "test": "node test/run_local_test.js"
+  },
+  "dependencies": {
+    "apify": "^3.2.6",
+    "cheerio": "^1.0.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "license": "MIT"
+}
